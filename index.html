@@ -1,0 +1,203 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Akorg | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a id="top"></a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <a class="brand-link" href="#top">Akorg</a>
+        </div>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav-link" href="#about">About Me</a>
+          <a class="nav-link" href="#projects">Project Details</a>
+          <a class="nav-link" href="#skills">Skills</a>
+          <a class="nav-link" href="#recommendations">Recommendations</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="about" class="section">
+        <div class="container">
+          <div class="about-grid">
+            <div class="avatar" aria-hidden="true">
+              <span class="avatar-initials">AK</span>
+            </div>
+
+            <div class="about-content">
+              <h1 class="profile-name">Akorg</h1>
+              <p class="lead">
+                I build reliable web experiences with a focus on clean UI, accessibility, and maintainable code.
+                I enjoy turning ideas into responsive, user-friendly products.
+              </p>
+
+              <div class="about-meta">
+                <div class="meta-card">
+                  <div class="meta-title">Focus</div>
+                  <div class="meta-value">Front-end Engineering</div>
+                </div>
+                <div class="meta-card">
+                  <div class="meta-title">Interests</div>
+                  <div class="meta-value">Design Systems, Performance</div>
+                </div>
+                <div class="meta-card">
+                  <div class="meta-title">Location</div>
+                  <div class="meta-value">UTC+09</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Skills</h2>
+          <div class="grid-3">
+            <article class="card skill-card">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 3h16l-1.5 17L12 22l-6.5-2L4 3z" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M7 7h10l-.7 8.5L12 17.8l-4.3-2.3L7 7z" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </div>
+              <h3 class="card-title">HTML5 & Semantic Markup</h3>
+              <p class="card-text">Accessible structure, SEO-friendly sections, and clean document outlines.</p>
+            </article>
+
+            <article class="card skill-card">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M4 4h16v16H4V4z" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M4 9h16" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M9 20V9" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </div>
+              <h3 class="card-title">Responsive CSS</h3>
+              <p class="card-text">Flexbox/grid layouts, fluid typography, and mobile-first styling.</p>
+            </article>
+
+            <article class="card skill-card">
+              <div class="skill-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M12 2v20" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M2 12h20" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M6 6l12 12" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M18 6L6 18" stroke="currentColor" stroke-width="1.5" />
+                </svg>
+              </div>
+              <h3 class="card-title">JavaScript (DOM + Events)</h3>
+              <p class="card-text">Interactive UI, form handling, and lightweight client-side logic.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section">
+        <div class="container">
+          <h2 class="section-title">Project Details</h2>
+          <div class="grid-3">
+            <article class="card">
+              <h3 class="card-title">Task Tracker Mini-App</h3>
+              <p class="card-text">A compact single-page task manager with local persistence and keyboard-friendly controls.</p>
+              <ul class="card-list">
+                <li>Filter by status (open/done)</li>
+                <li>Fast add/edit interactions</li>
+                <li>Responsive layout for mobile</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Recipe Finder UI</h3>
+              <p class="card-text">A clean search interface that highlights ingredients, steps, and nutrition summaries.</p>
+              <ul class="card-list">
+                <li>Card-based results</li>
+                <li>Accessible typography</li>
+                <li>Performance-friendly rendering</li>
+              </ul>
+            </article>
+
+            <article class="card">
+              <h3 class="card-title">Portfolio Component Library</h3>
+              <p class="card-text">Reusable sections (cards, buttons, modals) extracted into consistent patterns.</p>
+              <ul class="card-list">
+                <li>Shared spacing/typography tokens</li>
+                <li>Stateful components</li>
+                <li>Simple, maintainable CSS</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="recommendations" class="section section-alt">
+        <div class="container">
+          <h2 class="section-title">Recommendations</h2>
+
+          <div id="recommendation-list" class="recommendations">
+            <div class="recommendation">
+              <p class="quote">“Strong attention to detail and great communication throughout the project.”</p>
+              <span class="byline">— Product Teammate</span>
+            </div>
+            <div class="recommendation">
+              <p class="quote">“Delivered a polished, responsive UI while keeping the codebase easy to maintain.”</p>
+              <span class="byline">— Front-end Peer</span>
+            </div>
+            <div class="recommendation">
+              <p class="quote">“Quick to iterate, receptive to feedback, and consistently focused on user experience.”</p>
+              <span class="byline">— Design Partner</span>
+            </div>
+          </div>
+
+          <div class="card form-card">
+            <h3 class="card-title">Leave a recommendation</h3>
+            <form id="recommendation-form" class="rec-form">
+              <label class="field">
+                <span class="field-label">Your name (optional)</span>
+                <input id="rec-name" class="input" type="text" placeholder="e.g., Sam" autocomplete="name" />
+              </label>
+
+              <label class="field">
+                <span class="field-label">Message</span>
+                <textarea
+                  id="rec-message"
+                  class="textarea"
+                  rows="4"
+                  placeholder="Write your recommendation here..."
+                  required
+                ></textarea>
+              </label>
+
+              <button class="button" type="submit">Submit</button>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <a class="home-fab" href="#top" aria-label="Home">
+        <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M4 11.5l8-7 8 7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M6.5 10.8V20h11V10.8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+        </svg>
+      </a>
+
+      <div id="popup" class="popup" aria-hidden="true" role="dialog" aria-label="Recommendation submitted">
+        <div class="popup-card">
+          <div class="popup-title">Thank you!</div>
+          <div class="popup-text">Your recommendation has been added.</div>
+          <button id="popup-close" class="button button-secondary" type="button">Close</button>
+        </div>
+      </div>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

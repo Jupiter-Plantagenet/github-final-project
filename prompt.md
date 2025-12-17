@@ -1,0 +1,1 @@
+Strip all parts that are not part of the questions or associated options from @task.md, replace the contents of task.md with the filtered content and then highlight the answers to the questions in the filtered content. 
